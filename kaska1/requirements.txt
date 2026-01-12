@@ -1,0 +1,12 @@
+numpy
+opencv-python
+torch
+torchaudio
+ultralytics
+# insightface  <-- Removed temporarily (difficult to install on Windows)
+tqdm
+pyaudio
+google-genai
+python-dotenv
+roboflow
+scipy
